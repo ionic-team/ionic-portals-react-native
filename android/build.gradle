@@ -17,7 +17,7 @@ def getExtOrIntegerDefault(name) {
 }
 
 android {
-  namespace "com.ionic.portalsreactnative"
+  namespace "io.ionic.portals.reactnative"
 
   compileSdk getExtOrIntegerDefault("compileSdkVersion")
 
