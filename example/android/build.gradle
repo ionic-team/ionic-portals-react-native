@@ -3,7 +3,9 @@ buildscript {
         buildToolsVersion = "34.0.0"
         minSdkVersion = 26
         compileSdkVersion = 37
-        targetSdkVersion = 37
+        // Capacitor 9 needs compileSdk 37 only. Targeting 37 blocks Metro on 10.0.2.2
+        // unless the app requests ACCESS_LOCAL_NETWORK.
+        targetSdkVersion = 36
         ndkVersion = "26.1.10909125"
         kotlinVersion = "2.1.20"
     }
