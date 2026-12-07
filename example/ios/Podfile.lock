@@ -1,8 +1,6 @@
 PODS:
   - boost (1.84.0)
-  - Capacitor (8.0.2):
-    - CapacitorCordova
-  - CapacitorCordova (8.0.2)
+  - Capacitor (9.0.0)
   - DoubleConversion (1.1.6)
   - fast_float (8.0.0)
   - FBLazyVector (0.80.3)
@@ -11,10 +9,12 @@ PODS:
   - hermes-engine (0.80.3):
     - hermes-engine/Pre-built (= 0.80.3)
   - hermes-engine/Pre-built (0.80.3)
-  - IonicLiveUpdates (0.5.7)
-  - IonicPortals (0.13.0):
-    - Capacitor (~> 8.0.0)
-    - IonicLiveUpdates (< 0.6.0, >= 0.5.0)
+  - IonicLiveUpdates (0.6.0)
+  - IonicPortals (0.15.0):
+    - Capacitor (~> 9.0)
+    - IonicLiveUpdates (~> 0.6.0)
+    - LiveUpdateProvider (~> 1.0.0)
+  - LiveUpdateProvider (1.0.0)
   - RCT-Folly (2024.11.18.00):
     - boost
     - DoubleConversion
@@ -2129,15 +2129,15 @@ PODS:
     - React-perflogger (= 0.80.3)
     - React-utils (= 0.80.3)
     - SocketRocket
-  - ReactNativePortals (0.8.5):
+  - ReactNativePortals (0.9.1):
     - boost
     - DoubleConversion
     - fast_float
     - fmt
     - glog
     - hermes-engine
-    - IonicLiveUpdates (~> 0.5.7)
-    - IonicPortals (~> 0.13.0)
+    - IonicLiveUpdates (~> 0.6.0)
+    - IonicPortals (~> 0.15.0)
     - RCT-Folly
     - RCT-Folly/Fabric
     - RCTRequired
@@ -2243,9 +2243,9 @@ DEPENDENCIES:
 SPEC REPOS:
   trunk:
     - Capacitor
-    - CapacitorCordova
     - IonicLiveUpdates
     - IonicPortals
+    - LiveUpdateProvider
     - SocketRocket
 
 EXTERNAL SOURCES:
@@ -2399,16 +2399,16 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   boost: 7e761d76ca2ce687f7cc98e698152abd03a18f90
-  Capacitor: cd5a5e3ad0760dd32d45f84d09bd2bfe20a58799
-  CapacitorCordova: 2e3d1186f05f475e69c80ef3bf72af718cafac9d
+  Capacitor: 0e0d2c4a135e487f288bbae025110fcbc6fedc57
   DoubleConversion: cb417026b2400c8f53ae97020b2be961b59470cb
   fast_float: b32c788ed9c6a8c584d114d0047beda9664e7cc6
   FBLazyVector: fa64fc271e55ebd155a9ac8bec7450b236b43702
   fmt: a40bb5bd0294ea969aaaba240a927bd33d878cdd
   glog: 5683914934d5b6e4240e497e0f4a3b42d1854183
   hermes-engine: fff23161928673afcd95f63146e651726f68b384
-  IonicLiveUpdates: 2a722280f5052fcc5363b0e86317e9e7d1504215
-  IonicPortals: 46d90bde80dd6558046876f97d86bacb1f085e03
+  IonicLiveUpdates: a5a09c2fcc1f2b649f393e1e131800023cdf58bd
+  IonicPortals: 8b914b440baf459cfe9b803440afd5b57d6a80e7
+  LiveUpdateProvider: 4d997e54022424578786006c4f5c0eb6cf2e3a3f
   RCT-Folly: 846fda9475e61ec7bcbf8a3fe81edfcaeb090669
   RCTDeprecation: 2ebc9cc0329ede460c5d52956ce5e1ab715c2c2c
   RCTRequired: b83daef658afafdc68d85b97ed082f4497a8ffa4
@@ -2473,10 +2473,10 @@ SPEC CHECKSUMS:
   ReactAppDependencyProvider: bd4d54d31d1a9e2eddff7675bb7628731a42b98c
   ReactCodegen: 8e8c7dc0113d08d218f409fbb2cd3b966b982e11
   ReactCommon: 04362bc6625a80fa21b174f527352db70e5ad06a
-  ReactNativePortals: 4f57ce816c18b039d15baac7aab570188b63899c
+  ReactNativePortals: c2067bf3fa55096b08c709887c586b0f5178eadb
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
   Yoga: fb21153542336c6e7c4855022f4a93a286865259
 
-PODFILE CHECKSUM: a9a7394ba2f9302d0e7a8b5831692e5009dca6ee
+PODFILE CHECKSUM: 18b74eba9b1a655e429d69a37dbb04cd691f516b
 
 COCOAPODS: 1.16.2
