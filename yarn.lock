@@ -2388,13 +2388,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/cli@npm:^8.0.0":
-  version: 8.2.0
-  resolution: "@capacitor/cli@npm:8.2.0"
+"@capacitor/cli@npm:^9.0.0":
+  version: 9.1.1
+  resolution: "@capacitor/cli@npm:9.1.1"
   dependencies:
     "@ionic/cli-framework-output": ^2.2.8
     "@ionic/utils-subprocess": ^3.0.1
     "@ionic/utils-terminal": ^2.3.5
+    agent-cli-detector: ^0.1.7
     commander: ^12.1.0
     debug: ^4.4.0
     env-paths: ^2.2.0
@@ -2408,20 +2409,21 @@ __metadata:
     semver: ^7.6.3
     tar: ^7.5.3
     tslib: ^2.8.1
+    xcode: ^4.0.0
     xml2js: ^0.6.2
   bin:
     cap: bin/capacitor
     capacitor: bin/capacitor
-  checksum: 2971bc622077eb969f4bf2c2c01ae5525d5dd2b699fc5dc34f3e8ec0f58d19a77001ee9e8a773150be3627bd8547caec2c09cb8b7548f761dd5d99baf4b5a47c
+  checksum: 447046e92cc3c94030d6dbc2a61abc7516a9a36cce125f39561f70932ef027f044a71105b003bb679951e2cce314a8809b464b4fa61bc419e4ef4cc6a6ad4fca
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "@capacitor/core@npm:8.0.0"
+"@capacitor/core@npm:^9.0.0":
+  version: 9.1.1
+  resolution: "@capacitor/core@npm:9.1.1"
   dependencies:
     tslib: ^2.1.0
-  checksum: 8f36aa5a71a44be647c70590a38863e74749e64070b46b45d3d6db94df8036d46e9eff7f0b8563b00b8c0cd790255d57226615089c66c6cb7f4b95b0d321f7b3
+  checksum: 80f4ab53bb31702a32c000ac01b219552e7758f3a211893bf582db028d66cdccab153ace48fb124f4fd30df4489190d970b509fe841c435dfcb9cc6e0dc8f5f2
   languageName: node
   linkType: hard
 
@@ -2986,12 +2988,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ionic/portals@npm:^0.13.0":
-  version: 0.13.0
-  resolution: "@ionic/portals@npm:0.13.0"
+"@ionic/portals@npm:^0.14.0":
+  version: 0.14.0
+  resolution: "@ionic/portals@npm:0.14.0"
   peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-  checksum: 06216e70c043a6c8fc8dbb4a01dcc9cbc91dc0492d619ee9f128c4f55f7f3feb1bf71fb0a4bff720d2b1342118ed2b5d4f9696750a640b32e175021c6205a0f2
+    "@capacitor/core": ">=9.0.0"
+  checksum: 7753b2631e845675a655c61b93c96659ca26e5aa6b003f7add7bee5f990c4ba9dcb96f9eab8ef0e98e1437ba22a7d610a151b6185663356d9a7311a91f718a7f
   languageName: node
   linkType: hard
 
@@ -6092,6 +6094,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@xmldom/xmldom@npm:^0.9.10":
+  version: 0.9.12
+  resolution: "@xmldom/xmldom@npm:0.9.12"
+  checksum: 08de80e87726d26a72f8ce3ebce4698208894a63022a67142b8affd96f28ad45501a91101c4bd28ee5604ab86c2c285c218e1d923584bb47951bb78fd7cbfa60
+  languageName: node
+  linkType: hard
+
 "@xtuc/ieee754@npm:^1.2.0":
   version: 1.2.0
   resolution: "@xtuc/ieee754@npm:1.2.0"
@@ -6122,9 +6131,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "RNPortals@workspace:web"
   dependencies:
-    "@capacitor/cli": ^8.0.0
-    "@capacitor/core": ^8.0.0
-    "@ionic/portals": ^0.13.0
+    "@capacitor/cli": ^9.0.0
+    "@capacitor/core": ^9.0.0
+    "@ionic/portals": ^0.14.0
     "@ionic/react": ^8.0.0
     "@ionic/react-router": ^8.0.0
     "@testing-library/jest-dom": ^5.11.9
@@ -6282,6 +6291,15 @@ __metadata:
   version: 7.1.3
   resolution: "agent-base@npm:7.1.3"
   checksum: 87bb7ee54f5ecf0ccbfcba0b07473885c43ecd76cb29a8db17d6137a19d9f9cd443a2a7c5fd8a3f24d58ad8145f9eb49116344a66b107e1aeab82cf2383f4753
+  languageName: node
+  linkType: hard
+
+"agent-cli-detector@npm:^0.1.7":
+  version: 0.1.8
+  resolution: "agent-cli-detector@npm:0.1.8"
+  bin:
+    agent-cli-detector: dist/cli.js
+  checksum: a2cf159540a61f68e751174558766ad9efcc2fc4c7950e9caa91b3b3973631ac8f3a9b32b92f56ca305b20c66ca31caa6474b80e87e2cbeaf4af5f7bde13cd42
   languageName: node
   linkType: hard
 
@@ -7299,21 +7317,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"bplist-creator@npm:0.1.1":
+  version: 0.1.1
+  resolution: "bplist-creator@npm:0.1.1"
+  dependencies:
+    stream-buffers: 2.2.x
+  checksum: b0d40d1d1623f1afdbb575cfc8075d742d2c4f0eb458574be809e3857752d1042a39553b3943d2d7f505dde92bcd43e1d7bdac61c9cd44475d696deb79f897ce
+  languageName: node
+  linkType: hard
+
+"bplist-parser@npm:0.3.2, bplist-parser@npm:^0.3.2":
+  version: 0.3.2
+  resolution: "bplist-parser@npm:0.3.2"
+  dependencies:
+    big-integer: 1.6.x
+  checksum: fad0f6eb155a9b636b4096a1725ce972a0386490d7d38df7be11a3a5645372446b7c44aacbc6626d24d2c17d8b837765361520ebf2960aeffcaf56765811620e
+  languageName: node
+  linkType: hard
+
 "bplist-parser@npm:^0.2.0":
   version: 0.2.0
   resolution: "bplist-parser@npm:0.2.0"
   dependencies:
     big-integer: ^1.6.44
   checksum: d5339dd16afc51de6c88f88f58a45b72ed6a06aa31f5557d09877575f220b7c1d3fbe375da0b62e6a10d4b8ed80523567e351f24014f5bc886ad523758142cdd
-  languageName: node
-  linkType: hard
-
-"bplist-parser@npm:^0.3.2":
-  version: 0.3.2
-  resolution: "bplist-parser@npm:0.3.2"
-  dependencies:
-    big-integer: 1.6.x
-  checksum: fad0f6eb155a9b636b4096a1725ce972a0386490d7d38df7be11a3a5645372446b7c44aacbc6626d24d2c17d8b837765361520ebf2960aeffcaf56765811620e
   languageName: node
   linkType: hard
 
@@ -16730,6 +16757,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"plist@npm:^3.0.5":
+  version: 3.1.1
+  resolution: "plist@npm:3.1.1"
+  dependencies:
+    "@xmldom/xmldom": ^0.9.10
+    base64-js: ^1.5.1
+    xmlbuilder: ^15.1.1
+  checksum: 775b2befb6df97b145193e5c241dc63929c58c89673eebc51e06b4b5b3403d15d921140278644ddf6f51a6936d46450d35903a84fc4cba071c46d9c33141817d
+  languageName: node
+  linkType: hard
+
 "plist@npm:^3.1.0":
   version: 3.1.0
   resolution: "plist@npm:3.1.0"
@@ -19533,6 +19571,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"simple-plist@npm:^1.3.1":
+  version: 1.4.0
+  resolution: "simple-plist@npm:1.4.0"
+  dependencies:
+    bplist-creator: 0.1.1
+    bplist-parser: 0.3.2
+    plist: ^3.0.5
+  checksum: fa8086f6b781c289f1abad21306481dda4af6373b32a5d998a70e53c2b7218a1d21ebb5ae3e736baae704c21d311d3d39d01d0e6a2387eda01b4020b9ebd909e
+  languageName: node
+  linkType: hard
+
 "sisteransi@npm:^1.0.5":
   version: 1.0.5
   resolution: "sisteransi@npm:1.0.5"
@@ -19886,6 +19935,13 @@ __metadata:
     es-errors: ^1.3.0
     internal-slot: ^1.1.0
   checksum: be944489d8829fb3bdec1a1cc4a2142c6b6eb317305eeace1ece978d286d6997778afa1ae8cb3bd70e2b274b9aa8c69f93febb1e15b94b1359b11058f9d3c3a1
+  languageName: node
+  linkType: hard
+
+"stream-buffers@npm:2.2.x":
+  version: 2.2.0
+  resolution: "stream-buffers@npm:2.2.0"
+  checksum: 4587d9e8f050d689fb38b4295e73408401b16de8edecc12026c6f4ae92956705ecfd995ae3845d7fa3ebf19502d5754df9143d91447fd881d86e518f43882c1c
   languageName: node
   linkType: hard
 
@@ -22272,6 +22328,15 @@ __metadata:
     utf-8-validate:
       optional: true
   checksum: 91d4d35bc99ff6df483bdf029b9ea4bfd7af1f16fc91231a96777a63d263e1eabf486e13a2353970efc534f9faa43bdbf9ee76525af22f4752cbc5ebda333975
+  languageName: node
+  linkType: hard
+
+"xcode@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "xcode@npm:4.0.0"
+  dependencies:
+    simple-plist: ^1.3.1
+  checksum: 798c388d5300e6a756b8927d0ac51a6d1cb780626c783eac454e0f5572af4d98eb97b9da8234c56e4f9cef73a14fcabed8435d13c3e7240864a98ee1bb8d6ae5
   languageName: node
   linkType: hard
 

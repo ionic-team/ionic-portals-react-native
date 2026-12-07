@@ -1,6 +1,7 @@
 package io.ionic.portals.reactnative
 
 import com.facebook.react.bridge.*
+import io.ionic.portals.Portal
 
 internal class PortalManagerModule(reactContext: ReactApplicationContext) :
     ReactContextBaseJavaModule(reactContext) {
@@ -81,7 +82,9 @@ internal fun RNPortal.toReadableMap(): ReadableMap {
         if (it is Map<*, *>) map.putMap("initialContext", it.toReadableMap())
     }
 
-    portal.liveUpdateConfig?.let { map.putMap("liveUpdate", it.toReadableMap()) }
+    (portal.liveUpdateSource as? Portal.LiveUpdateSource.Ionic)?.let {
+        map.putMap("liveUpdate", it.liveUpdateConfig.toReadableMap())
+    }
 
     return map
 }

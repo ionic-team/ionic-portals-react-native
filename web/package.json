@@ -3,8 +3,8 @@
   "version": "0.0.1",
   "private": true,
   "dependencies": {
-    "@capacitor/core": "^8.0.0",
-    "@ionic/portals": "^0.13.0",
+    "@capacitor/core": "^9.0.0",
+    "@ionic/portals": "^0.14.0",
     "@ionic/react": "^8.0.0",
     "@ionic/react-router": "^8.0.0",
     "@testing-library/jest-dom": "^5.11.9",
@@ -62,7 +62,7 @@
     ]
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.0.0"
+    "@capacitor/cli": "^9.0.0"
   },
   "description": "An Ionic project"
 }

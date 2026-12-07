@@ -69,7 +69,9 @@ extension Portal: Encodable {
         try container.encode(self.plugins, forKey: .plugins)
         try container.encode(self.index, forKey: .index)
         try container.encode(self.assetMaps, forKey: .assetMaps)
-        try container.encode(self.liveUpdateConfig, forKey: .liveUpdate)
+        if case .ionic(_, let liveUpdateConfig) = self.liveUpdateSource {
+            try container.encode(liveUpdateConfig, forKey: .liveUpdate)
+        }
         try container.encodeIfPresent(webVitals, forKey: .webVitals)
     }
 }
@@ -85,7 +87,7 @@ extension Portal: Decodable {
         let liveUpdateConfig = try container.decodeIfPresent(LiveUpdate.self, forKey: .liveUpdate)
         let webVitals = try container.decodeIfPresent([String].self, forKey: .webVitals)
         
-        let portal = IonicPortals.Portal(name: name, startDir: startDir, index: index, assetMaps: assetMaps, plugins: plugins.toCapPlugin, liveUpdateManager: PortalsReactNative.lum, liveUpdateConfig: liveUpdateConfig)
+        let portal = IonicPortals.Portal(name: name, startDir: startDir, index: index, assetMaps: assetMaps, plugins: plugins.toCapPlugin, liveUpdateSource: liveUpdateConfig.map { .ionic(liveUpdateManager: PortalsReactNative.lum, liveUpdateConfig: $0) })
         self.init(_portal: portal, plugins: plugins, webVitals: webVitals)
     }
 }

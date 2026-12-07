@@ -7,8 +7,8 @@
 </div>
 <br />
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-iOS%2015.1%2B-lightgrey?style=flat-square" alt="Supports iOS 15.1 and up" />
-  <img src="https://img.shields.io/badge/platform-Android%20SDK%2024%2B-brightgreen?style=flat-square" alt="Supports Android SDK 24 and up" />
+  <img src="https://img.shields.io/badge/platform-iOS%2016%2B-lightgrey?style=flat-square" alt="Supports iOS 16 and up" />
+  <img src="https://img.shields.io/badge/platform-Android%20SDK%2026%2B-brightgreen?style=flat-square" alt="Supports Android SDK 26 and up" />
   <img src="https://img.shields.io/badge/platform-React%20Native%200.80.3%2B-blue?style=flat-square" alt="Supports React Native 0.80.3 and up" />
 </p>
 <p align="center">
